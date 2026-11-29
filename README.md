@@ -1,51 +1,237 @@
-<h1 align="center">Hi 👋, I'm Mohsin Javed</h1>
-<h3 align="center">A passionate frontend developer from Pakistan</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif">
+ <div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohsin-javed&label=Profile%20views&color=0e75b6&style=flat" alt="mohsin-javed" /> </p>
+# Hi, I'm Mohsin Javed 👋
 
-- 🌱 I’m currently learning **React Native**
+### Full Stack Software Engineer | Backend Engineering | Agentic AI
 
-- 👨‍💻 All of my projects are available at [https://github.com/mohsinjavedpc](https://github.com/mohsinjavedpc)
+Building scalable applications, intelligent AI systems, and reliable backend architectures.
 
-- 💬 Ask me about **Web, Mern**
+I enjoy solving real-world engineering problems through clean architecture, automation, and AI-powered solutions.
 
-- 📫 How to reach me **mohsinjavedpc@gmail.com**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohsin-javed.online)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsin-javed-b8a44641a)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohsinjavedx@gmail.com)
 
-- ⚡ Fun fact **I am a programmer.**
+<img src="https://komarev.com/ghpvc/?username=mohsinjavedx&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile Views" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/mohsin-javed-08738b1b7/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohsin javed" height="30" width="40" /></a>
-  <a href="https://fb.com/mohsinjaved" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mohsin javed" height="30" width="40" /></a>
-  <a href="https://www.hackerearth.com/mohsinjavedpc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="mohsinjavedpc" height="30" width="40" /></a>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 💼 Full Stack Software Engineer with **1.5+ years of professional experience**.
+- ⚙️ Focused on backend architecture, API development, and data consistency.
+- 🤖 Building AI-powered applications using **LLMs, RAG, LangGraph, and MCP**.
+- 🧠 Interested in Agentic AI, multi-agent systems, and intelligent automation.
+- ☁️ Exploring DevOps, Docker, Kubernetes, AWS, and CI/CD.
+- 🔭 Currently building advanced AI applications and backend systems.
+- 🎓 BS Information Technology — University of the Punjab (PUCIT), Lahore.
+- 🌍 Based in Lahore, Pakistan.
+
+**My engineering philosophy:** Build systems that are not only functional but reliable, scalable, and maintainable.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,django" />
 </p>
 
+### AI & LLM Engineering
 
-[![](https://raw.githubusercontent.com/Mohsin-Javed48/Mohsin-Javed48/master/profile-summary-card-output/nord_bright/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Mohsin-Javed48/Mohsin-Javed48/master/profile-summary-card-output/nord_bright/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/Mohsin-Javed48/Mohsin-Javed48/master/profile-summary-card-output/nord_bright/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Mohsin-Javed48/Mohsin-Javed48/master/profile-summary-card-output/nord_bright/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/Mohsin-Javed48/Mohsin-Javed48/master/profile-summary-card-output/nord_bright/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch" />
+</p>
 
+**Frameworks & Tools**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7952B3?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Chroma](https://img.shields.io/badge/Chroma-5B47FB?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-8B5CF6?style=flat-square)
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-0F766E?style=flat-square)
+
+### Databases & Data Storage
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,supabase,prisma" />
+</p>
+
+### DevOps & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,git,github,githubactions,bash" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Agentic Research & Knowledge Assistant
+
+**Advanced RAG System**
+
+An intelligent research assistant that allows users to explore and retrieve information from documents with evidence-backed answers.
+
+**Key Engineering Features**
+- Hybrid search using pgvector and PostgreSQL full-text search.
+- Reciprocal Rank Fusion (RRF).
+- Multi-step agent workflows using LangGraph.
+- Page-level citations and evidence verification.
+- Retrieval evaluation and hallucination control.
+
+**Technologies**
+
+`Next.js` `FastAPI` `LangChain` `LangGraph` `Chroma` `PostgreSQL` `Ollama`
+
+[View Repository](https://github.com/mohsinjavedx)
+
+</td>
+<td width="50%" valign="top">
+
+### 🖥️ Unified POS System
+
+**Offline-First & AI-Assisted POS**
+
+A point-of-sale system designed to maintain reliable transactions even when network connectivity is unavailable.
+
+**Key Engineering Features**
+- Offline sales using IndexedDB.
+- Idempotent transaction synchronization.
+- Register discovery using UDP.
+- Automatic reconnection.
+- AI procurement recommendations.
+- Vendor comparison and purchase order drafting.
+
+**Technologies**
+
+`Next.js` `NestJS` `Electron` `Supabase` `Redis` `LangChain` `Ollama`
+
+[View Repository](https://github.com/mohsinjavedx)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📦 Fulfillment Order Management System
+
+**Order Processing & Fulfillment**
+
+A production-oriented order management system focused on reliable imports and shipment lifecycle management.
+
+**Key Engineering Features**
+- Duplicate manifest import prevention.
+- Order validation and state protection.
+- Soft-deleted order restoration.
+- Shipment lifecycle management.
+- Import-level processing statistics.
+
+**Technologies**
+
+`React 19` `Vite` `Hono` `Prisma` `PostgreSQL` `TanStack`
+
+[View Portfolio](https://mohsin-javed.online)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 Summer EBT Application
+
+**Multi-State Benefit Enrollment Platform**
+
+A multi-tenant application designed to support enrollment workflows across different states.
+
+**Key Engineering Features**
+- Dynamic tenant resolution through subdomains.
+- State-specific configurations.
+- Enrollment window validation.
+- Searchable school and city dropdowns.
+- Debounced API requests and pagination.
+
+**Technologies**
+
+`Next.js` `React` `TypeScript` `Ant Design` `TanStack Query` `REST APIs`
+
+[View Portfolio](https://mohsin-javed.online)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohsinjavedx&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinjavedx&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=mohsinjavedx&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mohsinjavedx/mohsinjavedx/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## ⏱️ Coding Activity
+
+<div align="center">
+
+<!-- Optional: Enable WakaTime and replace the username below with your WakaTime username -->
+
+<a href="https://wakatime.com">
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&layout=compact&theme=transparent&hide_border=true" alt="Coding Activity" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, engineers, and teams working on interesting software and AI projects.
+
+Whether it's backend engineering, full-stack development, or Agentic AI, feel free to reach out.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohsin-javed.online)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsin-javed-b8a44641a)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohsinjavedx)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohsinjavedx@gmail.com)
+
+### Building. Learning. Engineering. 🚀
+
+</div>
